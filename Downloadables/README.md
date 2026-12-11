@@ -78,6 +78,10 @@ and checking the box from on to off. Because this does decrease your security it
 ## Linux
 Download the [MelonLoader Linux Installer](https://github.com/LavaGang/MelonLoader.Installer/releases/latest/download/MelonLoader.Installer.Linux) from that GitHub link.
 
+Make MelonLoader executable by running: [chmod +x MelonLoader.Installer.Linux]
+
+If you get an error when trying to launch MelonLoader "No usable version of libssl was found" you'll need to install .net manually https://learn.microsoft.com/en-us/dotnet/core/install/linux-debian?tabs=dotnet10
+
 Select `Version 0.7.3` and **do not** enable nightly builds.
 
 Point the installer at your game directory from Steam.
